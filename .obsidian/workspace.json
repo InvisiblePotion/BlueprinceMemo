@@ -1,0 +1,183 @@
+{
+  "main": {
+    "id": "43033627e6823c46",
+    "type": "split",
+    "children": [
+      {
+        "id": "b0867555b225d23e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "faf871e5114c8d57",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a6cafc760447d8d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ca511baf9aaeac0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8077e5bebd341ceb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "19d0f748753242bc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "#영구적",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "a6ffa7e60602e70f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 215.5
+  },
+  "right": {
+    "id": "cb26cff2c8cd69ac",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a8e06b7a28ad344",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6822dbc1715776f3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "806ea970388a36e5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ed3ddbff0fa2ede9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "2cf7d5ee87f8e8c9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:퀵 스위처 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 데일리 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false
+    }
+  },
+  "active": "19d0f748753242bc",
+  "lastOpenFiles": [
+    "Floorplans/Underground.md",
+    "Floorplans/Mechanical.md",
+    "Allowance 상자 문장 색.md",
+    "Classroom 힌트들.md",
+    "Floorplans/Drafting.md",
+    "Floorplans/Blueprint.md",
+    "Floorplans/Shops.md",
+    "Floorplans/Green Rooms.md",
+    "Floorplans/Red Rooms.md",
+    "Tomb 동상.md",
+    "images/Underground/Red door.jpg",
+    "images/Underground/Inner Sanctum/Sanctum key location.png",
+    "images/Underground/Inner Sanctum/Sanctum3.png",
+    "붉은 편지.md",
+    "체스 말.md",
+    "기타 정보.md",
+    "악보.md",
+    "Gallery.md",
+    "Floorplans/Hallways.md",
+    "images/Underground/Inner Sanctum/Sanctum1_solve.png",
+    "images/Underground/Inner Sanctum/Sanctum2.png",
+    "images/Underground/Inner Sanctum/Sanctum_2.png",
+    "images/Underground/Underground map.jpg",
+    "images/Underground/Inner Sanctum",
+    "images/Underground",
+    "images/20251224112819_1.jpg",
+    "방의 그림 두 장.md",
+    "images/Chess/Study.png",
+    "Floorplans/Green Rooms",
+    "Floorplans.md",
+    "Floorplans",
+    "Workshop 조각된 돌.md",
+    "images/Classroom/Classroom_Grade3.png",
+    "images/Classroom",
+    "무제 폴더 1",
+    "images/Chess",
+    "blue prince.md",
+    "images"
+  ]
+}
