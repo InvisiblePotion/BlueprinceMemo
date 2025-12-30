@@ -23,7 +23,7 @@ WOTIAR
 BUSKEW
 CHOVOT
 ```
-**PRODER 정답**
+**PONDER 정답**
 
 
 ### 7자
@@ -37,7 +37,7 @@ HHCRHSS
 CLMDAEG
 SRTLEZH
 ```
-
+**REALISE 정답**
 
 
 ### 8자
@@ -51,10 +51,4 @@ NHRPRION
 RRAGSOLR
 TYUTTHUK
 ```
-~~THOUGHTS~~
-
- PIN
- FIN
- SIN
-   INF
-SKIN
+**RUMINATE 정답**
